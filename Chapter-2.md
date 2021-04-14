@@ -1,1 +1,0 @@
-This second chapter is about the life of John Doe
